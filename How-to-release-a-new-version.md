@@ -3,12 +3,13 @@
 
 * Change the version number and the date in the `$DIRSVN/ade4/DESCRIPTION` file of the package 
 
-* Commit the changes with the appropriate messages (replace x by correct version numbers). Respect the number of "-" because it is used to create the page at http://pbil.univ-lyon1.fr/ADE-4/changelog.php?lang=
+* Commit the changes with the appropriate messages (replace x by correct version numbers). Respect the number of "-" because it is used to create the page [here](http://pbil.univ-lyon1.fr/ADE-4/changelog.php?lang=) 
 
 `git commit -m "---------- release of ade4 x.x-x ----------" $DIRSVN/ade4/DESCRIPTION`
 `git push master origin`
 
 * Create the new ChangeLog by
+
 `cd $DIRSVN/ade4`
 `git log --pretty --numstat --summary | git2cl > ChangeLog-new`
 
@@ -19,5 +20,6 @@
 * Remove the file ChangeLog-new by `rm ChangeLog-new`
 
 * Commit the changes in ChangeLog with the appropriate messages (replace x by correct version numbers) 
+
 `git commit -m "---------- release of ade4 x.x-x ----------" $DIRSVN/ade4/ChangeLog`
 `git push master origin`

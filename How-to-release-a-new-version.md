@@ -7,7 +7,7 @@
 
 `git commit -m "---------- release of ade4 x.x-x ----------" $DIRSVN/ade4/DESCRIPTION`
 
-`git push master origin`
+`git push origin master`
 
 * Create the new ChangeLog by
 
@@ -24,6 +24,6 @@
 
 `git commit -m "---------- release of ade4 x.x-x ----------" $DIRSVN/ade4/ChangeLog`
 
-`git push master origin`
+`git push origin master`
 
 * Add a new tag on github for the release of the new version

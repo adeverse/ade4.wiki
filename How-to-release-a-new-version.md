@@ -25,3 +25,5 @@
 `git commit -m "---------- release of ade4 x.x-x ----------" $DIRSVN/ade4/ChangeLog`
 
 `git push master origin`
+
+* Add a new tag on github for the release of the new version

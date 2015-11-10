@@ -1,5 +1,5 @@
-* I suppose that your git repository is in /home/stephane/Documents/svn/ . If it is not the case, specify the good path
-DIRSVN=/home/stephane/Documents/svn
+* I suppose that your git repository is in `/home/stephane/Documents/svn/` . If it is not the case, specify the good path
+`DIRSVN=/home/stephane/Documents/svn`
 
 * Change the version number and the date in the $DIRSVN/ade4/DESCRIPTION file of the package 
 
@@ -19,4 +19,5 @@ git log --pretty --numstat --summary | git2cl > ChangeLog-new
 * Remove the file ChangeLog-new by rm ChangeLog-new
 
 * Commit the changes in ChangeLog with the appropriate messages (replace x by correct version numbers) 
-svn commit -m "---------- release of ade4 x.x-x ----------" $DIRSVN/ade4/ChangeLog
+git commit -m "---------- release of ade4 x.x-x ----------" $DIRSVN/ade4/ChangeLog
+git push master origin

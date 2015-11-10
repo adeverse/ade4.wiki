@@ -12,6 +12,7 @@
 * Create the new ChangeLog by
 
 `cd $DIRSVN/ade4`
+
 `git log --pretty --numstat --summary | git2cl > ChangeLog-new`
 
 * Copy by hand the new entries in the the file ChangeLog (i.e. modifications made after the last release)

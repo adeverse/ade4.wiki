@@ -1,5 +1,7 @@
-* I suppose that your git repository is in `/home/stephane/Documents/svn/` . If it is not the case, specify the good path
-`DIRSVN=/home/stephane/Documents/svn`
+* I suppose that your git repository is in `/path/for/git/repository/`. 
+
+* Change your current directory
+`cd /path/for/git/repository/`
 
 * Update your git repository
 

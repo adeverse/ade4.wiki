@@ -1,8 +1,8 @@
 * I suppose that your git repository of `ade4` is in `/path/for/git/repository/ade4/`. 
 
-* Change your current directory. `cd /path/for/git/repository/ade4/`
+* Change your current directory: `cd /path/for/git/repository/ade4/`
 
-* Update your git repository. `git pull`
+* Update your git repository: `git pull`
 
 * Change by hand the version number (`Version` field) and the date (`Date` field) in the `DESCRIPTION` file of the package.
 
@@ -18,11 +18,11 @@
 
 * Copy by hand the new entries in the the file `ChangeLog` (i.e. modifications made after the last release).
 
-* If required, edit some text in the file ChangeLog and save the file.
+* If required, edit some text in the file `ChangeLog` and save the file.
 
-* Remove the file ChangeLog-new by `rm ChangeLog-new`
+* Remove the file `ChangeLog-new` by `rm ChangeLog-new`
 
-* Commit the changes in ChangeLog with the appropriate message (replace x by correct version numbers) 
+* Commit the changes in `ChangeLog` with the appropriate message (replace x by correct version numbers) 
 
 `git commit -m "---------- release of ade4 x.x-x ----------" ChangeLog`
 

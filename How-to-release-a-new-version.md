@@ -1,10 +1,10 @@
 * I suppose that your git repository of `ade4` is in `/path/for/git/repository/ade4/`. 
 
-* Change your current directory: `cd /path/for/git/repository/ade4/`
+* Change your current directory. `cd /path/for/git/repository/ade4/`
 
-* Update your git repository: `git pull`
+* Update your git repository. `git pull`
 
-* Change the version number (`Version` field) and the date (`Date` field) in the `DESCRIPTION` file of the package.
+* Change by hand the version number (`Version` field) and the date (`Date` field) in the `DESCRIPTION` file of the package.
 
 * Commit the changes with the appropriate message (replace x by correct version numbers). Respect the number of "-" because it is used to create the page [here](http://pbil.univ-lyon1.fr/ADE-4/changelog.php?lang=).
 
@@ -12,7 +12,7 @@
 
 `git push origin master`
 
-* Create the ChangeLog-new file by
+* Create the `ChangeLog-new` file by:
 
 `git log --pretty --numstat --summary | git2cl > ChangeLog-new`
 

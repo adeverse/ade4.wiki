@@ -1,4 +1,4 @@
-* I suppose that your git repository of `ade4` is in `/path/for/git/repository/ade4/`. 
+* I suppose that your git repository of `ade4` is in `/path/for/git/repository/`. 
 
 * Change your current directory: `cd /path/for/git/repository/ade4/`
 

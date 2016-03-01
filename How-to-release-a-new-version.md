@@ -28,4 +28,6 @@
 
 `git push origin master`
 
-* Add a new tag on github for the release of the new version
+* Submit the package to CRAN.
+
+* When it is accepted, add a new tag on github for the release of the new version.

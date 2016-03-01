@@ -1,6 +1,10 @@
 * I suppose that your git repository is in `/home/stephane/Documents/svn/` . If it is not the case, specify the good path
 `DIRSVN=/home/stephane/Documents/svn`
 
+* Update your git repository
+
+`git pull`
+
 * Change the version number and the date in the `$DIRSVN/ade4/DESCRIPTION` file of the package 
 
 * Commit the changes with the appropriate messages (replace x by correct version numbers). Respect the number of "-" because it is used to create the page [here](http://pbil.univ-lyon1.fr/ADE-4/changelog.php?lang=) 

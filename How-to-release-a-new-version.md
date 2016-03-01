@@ -30,4 +30,4 @@
 
 * Submit the package to CRAN.
 
-* When it is accepted, add a new tag on github for the release of the new version.
+* When it is accepted, add a new tag on github for the release of the new version. Finally, attach the Windows and Mac binaries of the new version to the new tag.

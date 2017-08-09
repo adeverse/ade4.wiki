@@ -16,7 +16,7 @@
 
 `git log --pretty --numstat --summary | git2cl > ChangeLog-new`
 
-* Copy by hand the new entries in the the file `ChangeLog` (i.e. modifications made after the last release).
+* Copy by hand the new entries in the file `ChangeLog` (i.e. modifications made after the last release).
 
 * If required, edit some text in the file `ChangeLog` and save the file.
 

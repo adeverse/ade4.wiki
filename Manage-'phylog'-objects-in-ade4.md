@@ -19,4 +19,4 @@ Not exported
 
 > "newick2phylog" is the only one function that creates an object of "phylog" class.
 
-> "phylog objects from ade4 are now deprecated; users are encouraged to use the adephylo package, which uses phylo and phylo4 objects directly." in https://www.rdocumentation.org/packages/phylobase/versions/0.6.8/topics/phylog-class
+> "phylog objects from ade4 are now deprecated; users are encouraged to use the adephylo package, which uses phylo and phylo4 objects directly.". See in https://www.rdocumentation.org/packages/phylobase/versions/0.6.8/topics/phylog-class

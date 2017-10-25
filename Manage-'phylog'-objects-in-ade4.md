@@ -11,7 +11,12 @@ Exported
 * **PI2newick** : import data files from the PI Package of Abouheif (1999)
 * **mld**(..., phylog=NULL, ...)
 
-
 Not exported
 * **table.prepare**(..., pos = "pylog")
 * **newick2phylog.addtools**
+
+--------------------
+
+> "newick2phylog" is the only one function that creates an object of "phylog" class.
+
+> "phylog objects from ade4 are now deprecated; users are encouraged to use the adephylo package, which uses phylo and phylo4 objects directly." in https://www.rdocumentation.org/packages/phylobase/versions/0.6.8/topics/phylog-class

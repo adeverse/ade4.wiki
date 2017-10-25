@@ -1,6 +1,6 @@
 Exported
 * :+1: Already deprecated : **EH**, **randEH**, **optimEH**, **orisaved**
-* Graphical functions : **plot.phylog** (S3 method), **table.phylog**, **dotchart.phylog**, **symbols.phylog**, **radial.phylog**
+* Graphical functions : **plot.phylog** (S3 method), **table.phylog**, **dotchart.phylog**, **symbols.phylog**, **radial.phylog** --> to implement in adegraphics ??
 * **print.phylog** (S3 method), **phylog.extract**, **phylog.permut**
 * **newick2phylog**, **hclust2phylog**, **taxo2phylog**
 * **variance.phylog** : "phyl" doit hériter de la classe "phylog"

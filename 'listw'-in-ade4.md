@@ -1,2 +1,2 @@
 Exported
-**multispati.rtest**
+* **multispati.rtest** : object of class 'listw' with style 'W' expected

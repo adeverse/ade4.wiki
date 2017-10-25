@@ -3,9 +3,9 @@ Exported
 * Graphical functions : **plot.phylog** (S3 method), **table.phylog**, **dotchart.phylog**, **symbols.phylog**, **radial.phylog** --> to implement in adegraphics ??
 * **print.phylog** (S3 method), **phylog.extract**, **phylog.permut**
 * **newick2phylog**, **hclust2phylog**, **taxo2phylog**
-* **variance.phylog** : "phyl" doit hériter de la classe "phylog"
-* **enum.phylog** : "phyl" doit hériter de la classe "phylog"
-* **originality** : "phyl" doit hériter de la classe "phylog"
+* **variance.phylog** : "Object of class 'phylog' expected"
+* **enum.phylog** : "Object of class 'phylog' expected"
+* **originality** : "Object of class 'phylog' expected"
 * **as.taxo**, **dist.taxo**: create and manage object of "taxo" class (used in the "taxo2phylog" function)
 * **gearymoran** : Moran's I and Geary'c randomization tests for spatial and phylogenetic autocorrelation
 * **PI2newick** : import data files from the PI Package of Abouheif (1999)

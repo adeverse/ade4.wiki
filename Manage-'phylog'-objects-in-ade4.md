@@ -1,5 +1,5 @@
 Exported
-* :+1: Previously deprecated : **EH**, **randEH**, **optimEH**, **orisaved**
+* :+1: Already deprecated : **EH**, **randEH**, **optimEH**, **orisaved**
 * Graphical functions : **plot.phylog** (S3 method), **table.phylog**, **dotchart.phylog**, **symbols.phylog**, **radial.phylog**
 * **print.phylog** (S3 method), **phylog.extract**, **phylog.permut**
 * **newick2phylog**, **hclust2phylog**, **taxo2phylog**

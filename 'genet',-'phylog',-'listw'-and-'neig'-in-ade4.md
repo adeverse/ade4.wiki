@@ -1,9 +1,6 @@
 ## `genet` in `ade4`
 Exported
-* `char2genet`, `count2genet`, `freq2genet` : output value = `class(res) <- c("genet","list")`
-* `dist.genet(genet, ...)` : genetic distances from gene frequencies
-* `fuzzygenet` : reading a table of genetic data (diploid individuals)
-
+* :+1: Already deprecated : `char2genet`, `count2genet`, `freq2genet`, `dist.genet`, `fuzzygenet`
 
 ***
 ## `phylog` in `ade4`
@@ -33,7 +30,8 @@ Not exported
 *** 
 ## `listw` in `ade4`
 Exported
-* `multispati`, `multispati.rtest`, `multispati.randtest` : "Object of class 'listw' with style 'W' expected"
+* :+1: Already deprecated : `multispati`
+* `multispati.rtest`, `multispati.randtest` : "Object of class 'listw' with style 'W' expected"
 
 Used in
 * the data : `vegtf`, `avijons`, `westafrica`, `mafragh`, `kcponds`
@@ -50,7 +48,7 @@ Exported
 
 Non exported
 * `neig.util.GtoL`, `neig.util.LtoG`
-* `orthogram` : already deprecated
+* :+1: Already deprecated : `orthogram`
 
 Used in
 * `s.kde2d`, `s.label`, `s.logo`, `s.value`, `s.image`, `dotcircle` (example)

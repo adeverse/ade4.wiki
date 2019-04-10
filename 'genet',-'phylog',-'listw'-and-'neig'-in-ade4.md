@@ -1,11 +1,11 @@
 ## `genet` in `ade4`
 Exported
-* :+1: Already deprecated : `char2genet`, `count2genet`, `freq2genet`, `dist.genet`, `fuzzygenet`
+* :put_litter_in_its_place: Removed : `char2genet`, `count2genet`, `freq2genet`, `dist.genet`, `fuzzygenet`
 
 ***
 ## `phylog` in `ade4`
 Exported
-* :no_entry_sign: Removed : `EH`, `randEH`, `optimEH`, `orisaved`
+* :put_litter_in_its_place: Removed : `EH`, `randEH`, `optimEH`, `orisaved`
 * Graphical functions : `plot.phylog` (S3 method), `table.phylog`, `dotchart.phylog`, `symbols.phylog`, `radial.phylog` --> to implement in adegraphics ??
 * `print.phylog` (S3 method), `phylog.extract`, `phylog.permut`
 * `newick2phylog`, `hclust2phylog`, `taxo2phylog`
@@ -30,7 +30,7 @@ Not exported
 *** 
 ## `listw` in `ade4`
 Exported
-* :+1: Already deprecated : `multispati`, `print.multispati`, `plot.multispati`, `summary.multispati`
+* :hourglass: Deprecated : `multispati`, `print.multispati`, `plot.multispati`, `summary.multispati`
 * `multispati.rtest`, `multispati.randtest` : "Object of class 'listw' with style 'W' expected"
 
 Used in
@@ -48,7 +48,7 @@ Exported
 
 Non exported
 * `neig.util.GtoL`, `neig.util.LtoG`
-* :+1: Already deprecated : `orthogram`
+* :put_litter_in_its_place: Removed : `orthogram`
 
 Used in
 * `s.kde2d`, `s.label`, `s.logo`, `s.value`, `s.image`, `dotcircle` (example)

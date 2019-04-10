@@ -30,7 +30,7 @@ Not exported
 *** 
 ## `listw` in `ade4`
 Exported
-* :+1: Already deprecated : `multispati`
+* :+1: Already deprecated : `multispati`, `print.multispati`, `plot.multispati`, `summary.multispati`
 * `multispati.rtest`, `multispati.randtest` : "Object of class 'listw' with style 'W' expected"
 
 Used in

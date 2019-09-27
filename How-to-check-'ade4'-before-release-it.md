@@ -146,7 +146,7 @@ revdepcheck::revdep_check(".", num_workers = 2, quiet = FALSE, timeout = as.diff
 ```
 
 
-The output looks like this :
+The output looks like this (2019-09-26):
 ```r
 ── INIT ─────────────────────────────────────────────────── Computing revdeps ──
 ── INSTALL ─────────────────────────────────────────────────────── 2 versions ──

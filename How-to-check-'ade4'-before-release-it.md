@@ -14,7 +14,7 @@ svn checkout https://svn.r-project.org/R/trunk/ .
 nano VERSION
 
 # Create a variable VERSION
-VERSION="3.7.0"
+VERSION="4.1.0"
 
 # Retrieve the recommanded packages
 wget -r -l1 --no-parent -A\*.gz -nd -P src/library/Recommended \  http://CRAN.R-project.org/src/contrib/$VERSION/Recommended 
@@ -68,9 +68,17 @@ Rdev
 In `Rdev`, install packages needed to build and check `ade4` (about 30 minutes).
 
 ```r
-install.packages(c("ade4TkGUI", "adephylo", "CircStats", "pixmap", "splancs", "waveslim"), 
-                 repos = "https://pbil.univ-lyon1.fr/CRAN/",
-                 lib = "~/Rdevel_release/librairies/")
+if(!requireNamespace("ade4TkGUI", quietly = TRUE)) install.packages("ade4TkGUI", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("adegraphics", quietly = TRUE)) install.packages("adegraphics", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("adephylo", quietly = TRUE)) install.packages("adephylo", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("ape", quietly = TRUE)) install.packages("ape", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("CircStats", quietly = TRUE)) install.packages("CircStats", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("deldir", quietly = TRUE)) install.packages("deldir", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("pixmap", quietly = TRUE)) install.packages("pixmap", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("sp", quietly = TRUE)) install.packages("sp", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("spdep", quietly = TRUE)) install.packages("spdep", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("splancs", quietly = TRUE)) install.packages("splancs", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("waveslim", quietly = TRUE)) install.packages("waveslim", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
 ```
 
 Build the `ade4` package located in the directory `path` and check the archive as on CRAN.
@@ -89,64 +97,27 @@ The `ade4_*.tar.gz` archive can be sent to win-builder to be checked on a Window
 
 ## Check the reverse dependencies of `ade4`
 
-Prepare directories.
 
 ```sh
-# Clean
-rm -r ~/Rdevel_release/*.Rcheck
-rm ~/Rdevel_release/*.tar.gz
-rm -r ~/Rdevel_release/librairies/*
-sudo rm ~/Rdevel_release/ade4 -r
+# Move into the directory containing the development version of ade4
+cd ~/path/ade4
 
-# Copy
-cp ~/path/ade4 ~/Rdevel_release/ -r
-cd ~/Rdevel_release/ade4
-
-# Load Rdev
-Rdev
+# Load R (current version)
+R
 ```
 
-Install the CRAN and BioConductor packages needed to check reverse dependencies (around 80 minutes with `Ncpus = 2` in `install.packages()`).
+Install the `revdepcheck` package and launch the check of all reverse dependencies in a parallel process.
+On December 4, 2020, the 54 reverse dependencies were checked in more than an hour.
+
 ```r
-# CRAN packages
-pkg_cran <- c("adegenet", "ade4TkGUI", "adehabitatHR", "adehabitatHS", "adephylo", "alphahull", 
-              "analogue", "ape", "apTreeshape", "aSPU", "biclust", "BiocManager", "biomod2", 
-              "candisc", "caper", "caret", "ClassDiscovery", "clusterSim", "covr", "cowplot", 
-              "DDD", "dendextend", "dismo", "distory", "doParallel", "earth", "ecodist", "ecospat", 
-              "effects", "EMT", "entropart", "FactoClass", "fBasics", "FD", "fields", "FSA", "gam", 
-              "gdistance", "GDAtools", "gdistance", "geiger", "genetics", "geometry", "geomorph", 
-              "GGally", "ggpubr", "ggrepel", "glmnet", "gplots", "grImport", "hierfstat", "hypervolume", 
-              "igraph", "indicspecies", "labdsv", "lsa", "ltm", "maxent", "mediation", "MigClim", 
-              "mixOmics", "mmod", "modeest", "mvnormtest", "NbClust", "nlts", "npsm", "paleotree", 
-              "PCDimension", "pegas", "phangorn", "phyclust", "phylobase", "phylosignal", "phytools",
-              "picante", "plotly", "poppr", "qgraph", "R.utils", "rasterVis", "Rcmdr", "RGCCA", 
-              "rgrass7", "rgl", "rms", "RNeXML", "rstan", "rworldmap", "sde", "shinyBS", "SNFtool", 
-              "snowfall", "spacodiR", "spatstat", "spdep", "SPECIES", "splancs", "statnet", "statmod", 
-              "tm", "topicmodels", "usdm", "vegan", "VennDiagram", "virtualspecies")
-install.packages(pkg_cran, 
-                 repos = "https://pbil.univ-lyon1.fr/CRAN/", 
-                 lib = "~/Rdevel_release/librairies/",
-                 Ncpus = 2)
+if(!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+remotes::install_github("r-lib/revdepcheck", upgrade = "always")
 
-# Bioconductor packages
-pkg_bioc <- c("a4Base", "a4Core", "affy", "convert", "DESeq2", "genefilter", "graph", 
-              "made4", "marray", "MLP", "MotifDb", "MotIV", "multtest", 
-              "org.Hs.eg.db", "rtracklayer", "vsn")
-BiocManager::install(pkg_bioc, ask = FALSE)
-```
-
-Install the `revdepcheck` package (not currently on CRAN - 2019-09-26).
-```r
-source("https://install-github.me/r-lib/revdepcheck")
-```
-
-Run the reverse dependencies checking (here on 2 workers).
-```r
-revdepcheck::revdep_check(".", num_workers = 2, quiet = FALSE, timeout = as.difftime(50, units = "mins"))
+revdepcheck::revdep_check(".", num_workers = 3, quiet = FALSE, timeout = as.difftime(50, units = "mins"))
 ```
 
 
-The output looks like this (2019-09-26):
+The output looks like this (2020-12-04):
 ```r
 ── INIT ─────────────────────────────────────────────────── Computing revdeps ──
 ── INSTALL ─────────────────────────────────────────────────────── 2 versions ──

@@ -110,7 +110,8 @@ Install the `revdepcheck` package and launch the check of all reverse dependenci
 On December 4, 2020, the 85 reverse dependencies were checked in more than two hours on 3 cores.
 
 ```r
-if(!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
+if(!requireNamespace("remotes", quietly = TRUE)) 
+   install.packages("remotes", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")
 remotes::install_github("r-lib/revdepcheck", upgrade = "always")
 
 revdepcheck::revdep_check(".", num_workers = 3, quiet = FALSE, timeout = as.difftime(50, units = "mins"))

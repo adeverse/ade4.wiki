@@ -107,7 +107,7 @@ R
 ```
 
 Install the `revdepcheck` package and launch the check of all reverse dependencies in a parallel process.
-On December 4, 2020, the 54 reverse dependencies were checked in more than an hour.
+On December 4, 2020, the 85 reverse dependencies were checked in more than two hours on 3 cores.
 
 ```r
 if(!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes", dependencies = TRUE, repos = "http://cran.univ-lyon1.fr")

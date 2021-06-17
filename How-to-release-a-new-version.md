@@ -4,7 +4,7 @@
 
 * Update your git repository: `git pull`
 
-* Change by hand the version number (`Version` field) and the date (`Date` field) in the `DESCRIPTION` file of the package.
+* Change by hand the version number (`Version` field) in the `DESCRIPTION` file of the package.
 
 * Commit the changes with the appropriate message (replace x by correct version numbers). Respect the number of "-" because it is used to create the page [here](http://pbil.univ-lyon1.fr/ADE-4/changelog.php?lang=).
 

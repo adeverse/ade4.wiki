@@ -10,3 +10,5 @@ In the future, we should:
 * remove associated arguments `neig` and `area` from `ade4` graphical functions (check also for argument `contour`)
 * replace `Spatial*` objects by `sf` objects in data sets
 * reimplement `adegraphics` functions to deal with `sf` objects instead of `sp`
+
+see the discussion at https://github.com/friendly/Guerry/issues/1#issuecomment-918208935 for more details

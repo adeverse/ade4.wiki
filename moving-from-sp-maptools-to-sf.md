@@ -12,3 +12,5 @@ In the future, we should:
 * reimplement `adegraphics` functions to deal with `sf` objects instead of `sp`
 
 see the discussion at https://github.com/friendly/Guerry/issues/1#issuecomment-918208935 for more details
+
+Bellow is the list of `ade4` data containing `sp` objects : `atlas`, `avijons`, `buech`, `butterfly`, `capitales`, `elec88`, `ggtortoises`, `irishdata`, `julliot`, `jv73`, `kcponds`, `mafragh`, `t3012`, `vegtf`

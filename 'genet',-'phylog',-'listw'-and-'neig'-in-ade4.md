@@ -1,12 +1,14 @@
 ## `genet` in `ade4`
-Exported
-* :put_litter_in_its_place: Removed : `char2genet`, `count2genet`, `freq2genet`, `dist.genet`, `fuzzygenet`
+Removed :put_litter_in_its_place:
+* `char2genet`, `count2genet`, `freq2genet`, `dist.genet`, `fuzzygenet`
 > See the datasets `hdpg`, `casitas`, `apis108` and `chevaine` which contain genetic data and are no longer consistent in `ade4`. Must be translocated to `adedata`.
 
 ***
 ## `phylog` in `ade4`
+Removed :put_litter_in_its_place:
+* `EH`, `randEH`, `optimEH`, `orisaved`
+
 Exported
-* :put_litter_in_its_place: Removed : `EH`, `randEH`, `optimEH`, `orisaved`
 * Graphical functions : `plot.phylog` (S3 method), `table.phylog`, `dotchart.phylog`, `symbols.phylog`, `radial.phylog` --> to implement in adegraphics ??
 * `print.phylog` (S3 method), `phylog.extract`, `phylog.permut`
 * `newick2phylog`, `hclust2phylog`, `taxo2phylog`
@@ -19,7 +21,7 @@ Exported
 * `mld(..., phylog=NULL, ...)`
 
 Not exported
-* `table.prepare(..., pos = "pylog")``
+* `table.prepare(..., pos = "pylog")`
 * `newick2phylog.addtools`
 
 > `newick2phylog` is the only one function that creates an object of `phylog` class.
@@ -30,16 +32,18 @@ Not exported
 
 *** 
 ## `listw` in `ade4`
-Exported
-* :hourglass: Deprecated : `multispati`, `print.multispati`, `plot.multispati`, `summary.multispati`
-* `multispati.rtest`, `multispati.randtest` : "Object of class 'listw' with style 'W' expected"
+Removed :put_litter_in_its_place:
+* `multispati`, `print.multispati`, `plot.multispati`, `summary.multispati`
 
-Used in
-* the data : `vegtf`, `avijons`, `westafrica`, `mafragh`, `kcponds`
+Exported
+* `multispati.rtest`, `multispati.randtest` : "Object of class 'listw' with style 'W' expected"
 
 
 ***
 ## `neig` in `ade4`
+Removed :put_litter_in_its_place:
+* `orthogram`
+
 Exported
 * `neig`, `nb2neig`, `neig2nb`, `neig2mat`, `dist.neig`, `scores.neig`
 * `print.neig` (S3 method), `summary.neig` (S3 method)
@@ -49,7 +53,6 @@ Exported
 
 Non exported
 * `neig.util.GtoL`, `neig.util.LtoG`
-* :put_litter_in_its_place: Removed : `orthogram`
 
 Used in
 * `s.kde2d`, `s.label`, `s.logo`, `s.value`, `s.image`, `dotcircle` (example)

@@ -1,7 +1,9 @@
 ## `genet` in `ade4`
 Removed :put_litter_in_its_place:
 * `char2genet`, `count2genet`, `freq2genet`, `dist.genet`, `fuzzygenet`
-> See the datasets `hdpg`, `casitas`, `apis108` and `chevaine` which contain genetic data and are no longer consistent in `ade4`. Must be translocated to `adedata`.
+
+Data
+* the datasets `hdpg`, `casitas`, `apis108` and `chevaine` which contain genetic data and are no longer consistent in `ade4`. Must be translocated to `adedata`. Not currently included in adegenet.
 
 ***
 ## `phylog` in `ade4`

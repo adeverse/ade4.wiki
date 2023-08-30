@@ -45,6 +45,7 @@ Exported
 ## `neig` in `ade4`
 Removed :put_litter_in_its_place:
 * `orthogram`
+* the data: `elec88$neig`, `atya$neig`, `buech$neig`, `sarcelles$neig`, `kponds$neig`, `zealand$neig`, `tintoodiel$neig`, `mafragh$neig`,
 
 Exported
 * `neig`, `nb2neig`, `neig2nb`, `neig2mat`, `dist.neig`, `scores.neig`
@@ -59,4 +60,4 @@ Non exported
 Used in
 * `s.kde2d`, `s.label`, `s.logo`, `s.value`, `s.image`, `dotcircle` (example)
 * `gearymoran` (example), `multispati` (example), `multispati.randtest` (example)
-* the data : `elec88`, `avijons` (example), `atya`, `westafrica` (example), `oribatib` (example), `buech`, `julliot` (example), `mafragh`, `sarcelles`, `kponds`, `tintoodiel`, `zealand`
+* the data: `avijons` (example), `westafrica` (example), `oribatib` (example), `julliot` (example), 

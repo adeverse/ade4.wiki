@@ -35,10 +35,8 @@ Not exported
 *** 
 ## `listw` in `ade4`
 Removed :put_litter_in_its_place:
-* `multispati`, `print.multispati`, `plot.multispati`, `summary.multispati`
+* `multispati`, `print.multispati`, `plot.multispati`, `summary.multispati`, `multispati.rtest`, `multispati.randtest`
 
-Exported
-* `multispati.rtest`, `multispati.randtest` : "Object of class 'listw' with style 'W' expected"
 
 
 ***

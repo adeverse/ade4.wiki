@@ -2,9 +2,9 @@ In the DESCRIPTION file of the ade4 package, we find 2 URLs:
 
 URL: https://adeverse.github.io/ade4/, http://pbil.univ-lyon1.fr/ADE-4/
 
-The GitHub URL of the `adeverse` organization: https://adeverse.github.io/ade4/ as well as the "historical" URL: https://pbil.univ-lyon1.fr/ADE-4/ which is in fact a redirection link to the GitHub URL. This redirection is done by a PHP script, without changing anything in the structure of the pbil web server.
+The GitHub URL of the `adeverse` organization: https://adeverse.github.io/ade4/ as well as the "historical" URL: https://pbil.univ-lyon1.fr/ADE-4/ which is in fact a redirection link to the GitHub URL. This redirection is done by a PHP script, without changing anything in the structure of the `pbil.univ-lyon1.fr` web server.
 
-In the `/www/htdocs/pbil/` directory we find the `ADE-4` directory, and an `ade4` link which allows to keep the old URL active:
+In the `/www/htdocs/pbil/` directory of the `pbil` web server we find the `ADE-4` directory, and an `ade4` link which allows to keep the old URL active:
 
 * drwxrwxr-x 7 www-data web 55 Jan 22 11:24 ADE-4
 * lrwxrwxrwx 1 www-data web 5 Nov 22, 2010 ade4 -> ADE-4

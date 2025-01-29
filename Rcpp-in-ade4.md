@@ -145,7 +145,7 @@ void R_init_ade4(DllInfo *dll)
 
 **Notes:**
 
-* One everything is set up, one can compile the ade4 package as usual with R CMD build/check/install.
+* Once everything is set up, one can compile the ade4 package as usual with R CMD build/check/install.
 * During development stages, function Rcpp::sourceCpp() can be used to compile and execute C++ functions, without re-building the whole package.
 * Function Rcpp::compileAttributes() should be used to update the new C++ function definitions in files RcppExports.cpp and RcppExports.R, but the header string "C_" must be added manually each time before each function name in file RcppExports.R.
 * Warning ! When using Rstudio for the "check" step, function Rcpp::compileAttributes(), will change files RcppExports.cpp and RcppExports.R. So the header string "C_" will be missing before function names, and compilation will fail.

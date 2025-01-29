@@ -9,10 +9,11 @@ In the `/www/htdocs/pbil/` directory of the `pbil` web server we find the `ADE-4
 * drwxrwxr-x 7 www-data web 55 Jan 22 11:24 ADE-4
 * lrwxrwxrwx 1 www-data web 5 Nov 22, 2010 ade4 -> ADE-4
 
-In the `/www/htdocs/pbil/ADE-4` directory, there are two PHP files which are symbolic links to the same `ade4New.php` file:
+In the `/www/htdocs/pbil/ADE-4` directory, there are three PHP files which are symbolic links to the same `ade4New.php` file:
 
 * lrwxrwxrwx 1 jthioulo bge 11 June 15, 2023 accueil.php -> ade4New.php
 * lrwxrwxrwx 1 jthioulo bge 11 June 15, 2023 index.php -> ade4New.php
+* lrwxrwxrwx 1 jthioulo bge 11 Jan 29, 2025 home.php -> ade4New.php
 
 The `ade4New.php` file itself contains a single line of PHP code, which consists of a header that redirects the browser to the `adeverse` GitHub URL:
 
